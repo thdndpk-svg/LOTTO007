@@ -1,12 +1,32 @@
 {
   "status": "ok",
-  "updated": "2026-12-06 07:31:15 KST",
-  "latest_round": 1252,
-  "total": 105,
+  "updated": "2026-12-13 14:25:25 KST",
+  "latest_round": 1254,
+  "total": 104,
   "sources": [
     "lottotapa_single"
   ],
   "draws": [
+    {
+      "round": 1254,
+      "date": "2026-12-12",
+      "numbers": [
+        6,
+        24,
+        33,
+        36,
+        39,
+        41
+      ],
+      "bonus": 43,
+      "w1": 0,
+      "a1": 0,
+      "w2": 0,
+      "a2": 0,
+      "w3": 0,
+      "a3": 0,
+      "source": "lottotapa_single"
+    },
     {
       "round": 1252,
       "date": "2026-11-28",
@@ -2059,46 +2079,6 @@
         42
       ],
       "bonus": 44,
-      "w1": 0,
-      "a1": 0,
-      "w2": 0,
-      "a2": 0,
-      "w3": 0,
-      "a3": 0,
-      "source": "lottotapa_single"
-    },
-    {
-      "round": 1134,
-      "date": "2024-08-24",
-      "numbers": [
-        6,
-        3,
-        7,
-        9,
-        13,
-        19
-      ],
-      "bonus": 24,
-      "w1": 0,
-      "a1": 0,
-      "w2": 0,
-      "a2": 0,
-      "w3": 0,
-      "a3": 0,
-      "source": "lottotapa_single"
-    },
-    {
-      "round": 1133,
-      "date": "2024-08-17",
-      "numbers": [
-        6,
-        13,
-        14,
-        20,
-        28,
-        29
-      ],
-      "bonus": 34,
       "w1": 0,
       "a1": 0,
       "w2": 0,
